@@ -1,0 +1,9 @@
+Unicode Samples:
+Quotes: “ ” « » „
+Single Quotes: ‘ ’ ´
+Dashes: – ‑ ‒ − — ―
+Spaces:                             　
+Arrows: ➔ → ⟶ ⇒ ⇾ ⟾ ← ⟵ ⇐ ⇽ ⟽ ↔ ⇔
+Math: × ⋅ ÷ ≤ ≦ ≥ ≧ ≠ ≈ ≃ ≅ ± √ ∞ π
+Punctuation: … ⋯ · • ∙ ‣ ‹ ›
+Legal/Other: © ™ ® ½ ¼ ¾ § ¶ † ‡
