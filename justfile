@@ -63,7 +63,9 @@ build-win-arm64:
 
 # Clean build artifacts
 clean:
-    rm -rf bin/ obj/
+    dotnet clean -c Debug
+    dotnet clean -c Release
+    rm -rf {{ output_dir }}
 
 # Run the program with arguments
 run *args:
