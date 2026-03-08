@@ -51,7 +51,7 @@ public class Program
         foreach (string file in files)
             scanner.ScanFile(file);
 
-        if (config.ReplaceStatus == ReplaceStatus.Unconfirmed)
+        if (config.ReplaceStatus == ReplaceStatus.Unconfirmed && summary.FileCount > 0)
         {
             Console.WriteLine($"\nWARNING: You are about to modify {summary.FileCount} file(s).");
             Console.Write("Do you want to continue? (y/N): ");
